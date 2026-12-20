@@ -80,6 +80,9 @@ This project was developed as part of **Prodesk Internship – Sprint 02**, focu
 ## 👩‍💻 Developer
 
 Developed as part of the Prodesk Internship Program.
+## screenshorts
+<img width="941" height="557" alt="image" src="https://github.com/user-attachments/assets/6d75cb70-d8aa-47e8-8a37-24f187c81423" />
+
 
 ---
 
