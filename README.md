@@ -53,11 +53,6 @@ Sprint-02-Cash-Flow/
 
 ## ⚙️ Installation and Setup
 
-1. Clone the repository:
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
 
 2. Open the project folder.
 
