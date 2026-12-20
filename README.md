@@ -68,12 +68,7 @@ cd server
 npm install
 ```
 
-4. Configure MongoDB connection in the `.env` file:
 
-```env
-MONGO_URI=your_mongodb_connection_string
-PORT=5000
-```
 
 5. Start the backend server:
 
