@@ -83,6 +83,15 @@ Developed as part of the Prodesk Internship Program.
 ## screenshorts
 <img width="941" height="557" alt="image" src="https://github.com/user-attachments/assets/6d75cb70-d8aa-47e8-8a37-24f187c81423" />
 
+<img width="930" height="557" alt="image" src="https://github.com/user-attachments/assets/2fc95358-ab45-44c0-812e-68956271d428" />
+
+<img width="813" height="442" alt="image" src="https://github.com/user-attachments/assets/426fdc0b-c279-4934-a952-da12c2580ccb" />
+
+<img width="836" height="410" alt="image" src="https://github.com/user-attachments/assets/64a03ad7-0325-4525-a9d5-30bf1f43c752" />
+
+<img width="866" height="490" alt="image" src="https://github.com/user-attachments/assets/a22e9516-cb89-4eb1-b229-477fd873a6dd" />
+
+
 
 ---
 
